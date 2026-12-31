@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+/* Tokens from the version 5 screens (ideate-screen-spec-v5.md).
+   Tailwind's own colors, text sizes, radii, shadows and container sizes are
+   cleared, so only these values can be used. */
+@theme {
+  --color-*: initial;
+  --text-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --container-*: initial;
+  --font-weight-*: initial;
+  --breakpoint-*: initial;
+  --animate-*: initial;
+  --ease-*: initial;
+
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+
+  /* These two never change. The others can, inside `on-brand`. */
+  --color-white: #ffffff;
+  --color-ink: #12231f;
+
+  --color-background: #f4f7f4;
+  --color-card: var(--color-white);
+  --color-foreground: var(--color-ink);
+  --color-muted-foreground: #4a5d57;
+  --color-muted: #e9efeb;
+  --color-border: #d8e2dc;
+  --color-input: #7b8e87;
+  --color-primary: #0f5c49;
+  --color-primary-foreground: var(--color-white);
+  --color-primary-hover: #0b4537;
+  --color-primary-subtle: #ddf0e6;
+  --color-ring: #0f5c49;
+  --color-success: #17653a;
+  --color-success-subtle: #dcf3e3;
+  --color-warning: #6f4500;
+  --color-warning-subtle: #fff0c2;
+  --color-destructive: #a52a2a;
+  --color-destructive-hover: #862020;
+  --color-destructive-subtle: #fce5e1;
+  --color-overlay: rgb(12 31 26 / 65%);
+
+  /* The dark band, and the bright colours that carry a meaning or a person */
+  --color-brand: #0f3b32;
+  --color-brand-line: #33594f;
+  --color-brand-soft: #b9d3c8;
+  /* The agreed part of the agreement bar */
+  --color-agreed: var(--color-brand);
+  --color-butter: #ffd66b;
+  --color-butter-hover: #ffe08f;
+  --color-mint: #9fdcbe;
+  --color-sky: #a9d3f0;
+  --color-sky-subtle: #e2f0fa;
+  --color-ocean: #1d567d;
+  --color-blush: #f9c6cf;
+  --color-blush-subtle: #fdebee;
+  --color-berry: #862743;
+  --color-rose: #f29bac;
+  --color-coral: #f08c72;
+
+  --text-hero: 3.5rem;
+  --text-hero--line-height: 4rem;
+  --text-hero--letter-spacing: -0.01em;
+  --text-page: 2.75rem;
+  --text-page--line-height: 3.25rem;
+  --text-page--letter-spacing: -0.01em;
+  --text-page-phone: 2rem;
+  --text-page-phone--line-height: 2.5rem;
+  --text-page-phone--letter-spacing: -0.01em;
+  --text-display: 1.75rem;
+  --text-display--line-height: 2.25rem;
+  --text-display--letter-spacing: -0.01em;
+  --text-title: 1.5rem;
+  --text-title--line-height: 2rem;
+  --text-title--letter-spacing: -0.01em;
+  --text-heading: 1.25rem;
+  --text-heading--line-height: 1.75rem;
+  --text-body: 1rem;
+  --text-body--line-height: 1.5rem;
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.25rem;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1rem;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  --radius-check: 0.25rem;
+  --radius-piece: 0.5rem;
+  --radius-field: 0.75rem;
+  --radius-control: 0.875rem;
+  --radius-panel: 1.125rem;
+  --radius-card: 1.5rem;
+  --radius-dialog: 1.75rem;
+  --radius-full: 9999px;
+  /* Letter tiles and status tiles, at every size */
+  --radius-tile: 30%;
+
+  --container-page: 70rem;
+  --container-client: 37.5rem;
+  --container-narrow: 35rem;
+  --container-panel: 32.5rem;
+  --container-form: 27.5rem;
+  --container-reading: 42rem;
+
+  --spacing-target-min: 2.75rem;
+  --spacing-field: 3rem;
+  --spacing-textarea: 6rem;
+  --spacing-topbar: 3.75rem;
+  --spacing-topbar-wide: 4.5rem;
+  --spacing-old-value: 7rem;
+  --spacing-row-figure: 9.5rem;
+  --spacing-row-news: 13rem;
+  --spacing-row-status: 9.5rem;
+  --spacing-side: 23.5rem;
+  --spacing-piece: 1.375rem;
+  --spacing-piece-min: 1.875rem;
+  /* Room for the fixed bar on a phone */
+  --spacing-bar: 6.5rem;
+
+  --shadow-card: 0 10px 28px rgb(15 59 50 / 6%);
+  --shadow-slip: 0 14px 36px rgb(15 59 50 / 9%);
+  --shadow-toast: 0 12px 28px rgb(15 59 50 / 24%);
+  --shadow-overlay: 0 24px 64px rgb(12 31 26 / 32%);
+  --shadow-bar: 0 -10px 28px rgb(15 59 50 / 12%);
+
+  /* Motion. Things arrive slowly enough to follow, and leave faster. */
+  --ease-arrive: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: var(--ease-standard);
+
+  --animate-fade-in: fade-in 200ms var(--ease-standard);
+  --animate-fade-out: fade-out 150ms var(--ease-standard);
+  --animate-slide-in: slide-in 360ms var(--ease-arrive);
+  --animate-slide-out: slide-out 200ms var(--ease-standard);
+  /* A message, a dialog or a list that takes the place of another */
+  --animate-rise: rise 320ms var(--ease-arrive);
+  /* Characters step up from behind the edge they stand on, wave once, and blink three times */
+  --animate-step-up: step-up 640ms var(--ease-arrive) backwards;
+  --animate-wave: wave 900ms var(--ease-standard) 700ms;
+  --animate-blink: blink 4600ms linear 1600ms 3;
+  /* The added piece of the agreement bar */
+  --animate-grow: grow 560ms var(--ease-arrive) 200ms backwards;
+  --animate-appear-late: appear 1ms linear 200ms both;
+  --animate-breathe: breathe 1600ms ease-in-out infinite;
+
+  @keyframes fade-in { from { opacity: 0; } }
+  @keyframes fade-out { to { opacity: 0; } }
+  @keyframes slide-in { from { transform: translateX(100%); } }
+  @keyframes slide-out { to { transform: translateX(100%); } }
+  @keyframes rise { from { opacity: 0; transform: translateY(0.75rem); } }
+  @keyframes step-up { from { transform: translateY(105%); } }
+  @keyframes wave { 25%, 75% { transform: rotate(-14deg); } 50% { transform: rotate(10deg); } }
+  @keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(0.1); } }
+  @keyframes grow { from { transform: scaleX(0); } }
+  @keyframes appear { from { visibility: hidden; } to { visibility: visible; } }
+  @keyframes breathe { 50% { opacity: 0.55; } }
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    /* Keeps a focused field clear of the fixed bar on a phone */
+    scroll-padding-block: 1.5rem;
+    accent-color: var(--color-primary);
+  }
+  @media (width < 48rem) {
+    html { scroll-padding-bottom: 7rem; }
+  }
+  ::selection { background: var(--color-butter); color: var(--color-ink); }
+  :is(h1, h2, h3) { text-wrap: balance; }
+  input, textarea { caret-color: var(--color-primary); }
+  button:not(:disabled), [role="radio"], input:is([type="checkbox"], [type="radio"]), select { cursor: pointer; }
+}
+
+/* Focus: 2 px ring with a 2 px gap, on every control */
+@utility focus-ring {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  &:focus-visible { outline-color: var(--color-ring); }
+}
+
+/* Less motion: nothing moves across the page, but messages and dialogs still fade in, so that a change is noticed. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --animate-slide-in: var(--animate-fade-in);
+    --animate-slide-out: var(--animate-fade-out);
+    --animate-rise: var(--animate-fade-in);
+    --animate-step-up: none;
+    --animate-wave: none;
+    --animate-blink: none;
+    --animate-grow: none;
+    --animate-breathe: none;
+  }
+  *, ::before, ::after { transition-duration: 0.01ms !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: 0s !important; animation-delay: 0s !important; }
+}
+
+/* Going to another page: the old one gives way quickly, and a project's letter travels to its new place. */
+::view-transition { pointer-events: none; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 160ms; }
+::view-transition-group(.travel) { animation-duration: 420ms; animation-timing-function: var(--ease-arrive); }
+
+/* Everything on the dark band. The same buttons, links and text, in colours that can be read there. */
+@utility on-brand {
+  --color-card: var(--color-brand);
+  --color-foreground: var(--color-white);
+  --color-muted-foreground: var(--color-brand-soft);
+  --color-muted: var(--color-brand-line);
+  --color-border: var(--color-brand-line);
+  --color-input: var(--color-brand-soft);
+  --color-primary: var(--color-butter);
+  --color-primary-foreground: var(--color-ink);
+  --color-primary-hover: var(--color-butter-hover);
+  --color-ring: var(--color-butter);
+  --color-agreed: var(--color-white);
+  color: var(--color-foreground);
+}
+
+/* The thicker line around buttons, and the dashed one around empty places */
+@utility edge {
+  border-width: 1.5px;
+}
+
+/* A part of a drawing that moves around its own middle, or its own foot */
+@utility part {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* A form or text on the left, and what it leads to on the right. One column on small screens. */
+@utility two-columns {
+  display: grid;
+  align-items: start;
+  gap: --spacing(6);
+  @variant lg {
+    grid-template-columns: minmax(0, 33rem) minmax(0, 1fr);
+    column-gap: --spacing(8);
+  }
+}
+/* A long list on the left, and short facts beside it. */
+@utility list-and-side {
+  display: grid;
+  align-items: start;
+  gap: --spacing(6);
+  @variant lg {
+    grid-template-columns: minmax(0, 1fr) var(--spacing-side);
+    column-gap: --spacing(8);
+  }
+}

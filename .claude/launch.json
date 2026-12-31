@@ -1,0 +1,41 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "scopeguard",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "scopeguard-app",
+        "run",
+        "start"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "scopeguard-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "scopeguard-app",
+        "run",
+        "dev"
+      ],
+      "port": 3000
+    },
+    {
+      "name": "scopeguard-launch",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "scopeguard-launch",
+        "run",
+        "start:local"
+      ],
+      "port": 3100,
+      "env": {
+        "PORT": "3100"
+      }
+    }
+  ]
+}

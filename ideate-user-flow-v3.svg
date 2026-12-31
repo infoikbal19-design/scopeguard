@@ -1,0 +1,872 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2812" height="4604" viewBox="0 0 2812 4604" font-family="Geist, system-ui, -apple-system, 'Helvetica Neue', sans-serif" role="img" aria-label="ScopeGuard user flow, version 3, for the launched product"><rect width="2812" height="4604" fill="#FAFAFA"/><text x="56" y="72" font-size="28" font-weight="600" fill="#18181B" text-anchor="start">ScopeGuard user flow, version 3</text>
+<text x="56" y="104" font-size="16" font-weight="400" fill="#52525B" text-anchor="start">The product at launch: from finding ScopeGuard to closing a project, or closing the account. Blue labels show what is new or changes from today&#x27;s app. Proposed; not tested with users.</text>
+<rect x="56" y="144" width="2700" height="824" rx="12" fill="#F4F4F5"/>
+<text x="96" y="182" font-size="20" font-weight="600" fill="#18181B" text-anchor="start">1. Discover and sign up</text>
+<text x="96" y="206" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Designer</text>
+<polyline points="316,678 388,678" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="396,678 386,684 386,672" fill="#52525B"/>
+<polyline points="616,678 688,678" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="696,678 686,684 686,672" fill="#52525B"/>
+<polyline points="806,612 806,294 988,294" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="996,294 986,300 986,288" fill="#52525B"/>
+<polyline points="916,678 988,678" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="996,678 986,684 986,672" fill="#52525B"/>
+<polyline points="1216,294 1288,294" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1296,294 1286,300 1286,288" fill="#52525B"/>
+<polyline points="1516,294 1552,294" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1560,294 1550,300 1550,288" fill="#52525B"/>
+<polyline points="1406,360 1406,412" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1406,420 1412,410 1400,410" fill="#52525B"/>
+<polyline points="1296,486 1106,486 1106,368" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1106,360 1100,370 1112,370" fill="#52525B"/>
+<polyline points="1216,678 1288,678" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1296,678 1286,684 1286,672" fill="#52525B"/>
+<polyline points="1516,678 1588,678" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1596,678 1586,684 1586,672" fill="#52525B"/>
+<polyline points="1406,744 1406,796" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1406,804 1412,794 1400,794" fill="#52525B"/>
+<polyline points="1296,870 1106,870 1106,752" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1106,744 1100,754 1112,754" fill="#52525B"/>
+<polyline points="1816,678 1888,678" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1896,678 1886,684 1886,672" fill="#52525B"/>
+<polyline points="2116,678 2188,678" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2196,678 2186,684 2186,672" fill="#52525B"/>
+<polyline points="2006,744 2006,796" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2006,804 2012,794 2000,794" fill="#52525B"/>
+<polyline points="1896,870 1706,870 1706,752" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1706,744 1700,754 1712,754" fill="#52525B"/>
+<polyline points="2416,678 2488,678" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2496,678 2486,684 2486,672" fill="#52525B"/>
+<g><rect x="96" y="612" width="220" height="132" rx="28" fill="#E4E4E7" stroke="#52525B" stroke-width="1.5"/>
+<text x="114" y="638" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">START, OUTSIDE THE APP</text>
+<text x="114" y="662" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Finds ScopeGuard</text>
+<text x="114" y="686" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">A search, an article or</text>
+<text x="114" y="706" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">a recommendation.</text>
+</g>
+<g><rect x="396" y="612" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="414" y="638" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-10</text>
+<text x="598" y="638" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="414" y="662" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Website</text>
+<text x="414" y="686" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">See what it does, how it</text>
+<text x="414" y="706" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">works and what it costs.</text>
+</g>
+<polygon points="806,612 916,678 806,744 696,678" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="806" y="673" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Has an</text>
+<text x="806" y="693" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">account?</text>
+<g><rect x="996" y="228" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1014" y="254" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-12</text>
+<text x="1198" y="254" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1014" y="278" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Log in</text>
+<text x="1014" y="302" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Email and password,</text>
+<text x="1014" y="322" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">or Google.</text>
+</g>
+<polygon points="1406,228 1516,294 1406,360 1296,294" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1406" y="299" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Correct?</text>
+<g><rect x="1296" y="420" width="220" height="132" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+<text x="1314" y="446" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-13</text>
+<text x="1498" y="446" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1314" y="470" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Cannot log in</text>
+<text x="1314" y="494" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Try again, or reset the</text>
+<text x="1314" y="514" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">password by email.</text>
+</g>
+<g><rect x="996" y="612" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1014" y="638" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-11</text>
+<text x="1198" y="638" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1014" y="662" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Sign up</text>
+<text x="1014" y="686" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Email and password, or</text>
+<text x="1014" y="706" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Google. Accept the terms</text>
+<text x="1014" y="726" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">and the privacy policy.</text>
+</g>
+<polygon points="1406,612 1516,678 1406,744 1296,678" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1406" y="683" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Accepted?</text>
+<g><rect x="1296" y="804" width="220" height="132" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+<text x="1314" y="830" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-11</text>
+<text x="1498" y="830" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1314" y="854" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Fix the details</text>
+<text x="1314" y="878" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Fields are marked. If the</text>
+<text x="1314" y="898" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">email has an account,</text>
+<text x="1314" y="918" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">log in instead.</text>
+</g>
+<g><rect x="1596" y="612" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1614" y="638" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">EML-01</text>
+<text x="1798" y="638" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1614" y="662" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Confirm the email</text>
+<text x="1614" y="686" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Open the link in the email.</text>
+<text x="1614" y="706" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Google accounts skip this.</text>
+</g>
+<polygon points="2006,612 2116,678 2006,744 1896,678" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="2006" y="683" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Confirmed?</text>
+<g><rect x="1896" y="804" width="220" height="132" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+<text x="1914" y="830" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-11A</text>
+<text x="2098" y="830" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1914" y="854" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">No email, or too late</text>
+<text x="1914" y="878" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Send a new link, or</text>
+<text x="1914" y="898" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">change the address.</text>
+</g>
+<g><rect x="2196" y="612" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="2214" y="638" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-14</text>
+<text x="2398" y="638" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="2214" y="662" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Set up the business</text>
+<text x="2214" y="686" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">The name clients will see,</text>
+<text x="2214" y="706" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">the currency and an</text>
+<text x="2214" y="726" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">hourly rate.</text>
+</g>
+<g><rect x="2496" y="612" width="220" height="132" rx="28" fill="#F0FDF4" stroke="#15803D" stroke-width="1.5"/>
+<text x="2514" y="638" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">RESULT</text>
+<text x="2698" y="638" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="2514" y="662" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Free plan starts</text>
+<text x="2514" y="686" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">One active project.</text>
+<text x="2514" y="706" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">No card needed.</text>
+</g>
+<text x="818" y="590" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Yes</text>
+<text x="956" y="668" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">No</text>
+<circle cx="1578" cy="294" r="18" fill="#18181B"/>
+<text x="1578" y="299" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="1538" y="284" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<text x="1418" y="395" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="1118" y="474" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Try again</text>
+<text x="1556" y="668" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<text x="1418" y="779" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="1118" y="858" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Try again</text>
+<text x="2156" y="668" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<text x="2018" y="779" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="1718" y="858" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Try again</text>
+<rect x="56" y="1048" width="2700" height="440" rx="12" fill="#F4F4F5"/>
+<text x="96" y="1086" font-size="20" font-weight="600" fill="#18181B" text-anchor="start">2. Set up a project</text>
+<text x="96" y="1110" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Designer</text>
+<polyline points="2606,744 2606,1008 76,1008 76,1198 88,1198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="96,1198 86,1204 86,1192" fill="#52525B"/>
+<polyline points="316,1198 388,1198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="396,1198 386,1204 386,1192" fill="#52525B"/>
+<polyline points="616,1198 688,1198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="696,1198 686,1204 686,1192" fill="#52525B"/>
+<polyline points="916,1198 988,1198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="996,1198 986,1204 986,1192" fill="#52525B"/>
+<polyline points="506,1264 506,1306" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="506,1314 512,1304 500,1304" fill="#52525B"/>
+<polyline points="506,1132 506,1090" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="506,1082 500,1092 512,1092" fill="#52525B"/>
+<polyline points="806,1264 806,1306" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="806,1314 812,1304 800,1304" fill="#52525B"/>
+<polyline points="206,1314 206,1272" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="206,1264 200,1274 212,1274" fill="#52525B"/>
+<polyline points="1216,1198 1288,1198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1296,1198 1286,1204 1286,1192" fill="#52525B"/>
+<polyline points="1516,1198 1588,1198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1596,1198 1586,1204 1586,1192" fill="#52525B"/>
+<polyline points="1816,1198 1888,1198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1896,1198 1886,1204 1886,1192" fill="#52525B"/>
+<polyline points="1706,1264 1706,1316" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1706,1324 1712,1314 1700,1314" fill="#52525B"/>
+<polyline points="1596,1390 1406,1390 1406,1272" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1406,1264 1400,1274 1412,1274" fill="#52525B"/>
+<polyline points="2116,1198 2188,1198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2196,1198 2186,1204 2186,1192" fill="#52525B"/>
+<polyline points="2416,1198 2550,1198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2558,1198 2548,1204 2548,1192" fill="#52525B"/>
+<g><rect x="96" y="1132" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="114" y="1158" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-01</text>
+<text x="298" y="1158" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">CHANGES</text>
+<text x="114" y="1182" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Dashboard</text>
+<text x="114" y="1206" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">First visit: no projects yet.</text>
+<text x="114" y="1226" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Later: projects and</text>
+<text x="114" y="1246" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">waiting requests.</text>
+</g>
+<polygon points="506,1132 616,1198 506,1264 396,1198" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="506" y="1203" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">What next?</text>
+<polygon points="806,1132 916,1198 806,1264 696,1198" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="806" y="1193" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Within the</text>
+<text x="806" y="1213" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">plan&#x27;s limit?</text>
+<g><rect x="996" y="1132" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1014" y="1158" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-01B</text>
+<text x="1198" y="1158" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1014" y="1182" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Create a project</text>
+<text x="1014" y="1206" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Name, client, client&#x27;s email,</text>
+<text x="1014" y="1226" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">budget, deadline and rate.</text>
+</g>
+<g><rect x="1296" y="1132" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1314" y="1158" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-01B</text>
+<text x="1498" y="1158" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1314" y="1182" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Add the agreement</text>
+<text x="1314" y="1206" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">What is included, what is</text>
+<text x="1314" y="1226" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">not, and how many rounds</text>
+<text x="1314" y="1246" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">of revisions.</text>
+</g>
+<polygon points="1706,1132 1816,1198 1706,1264 1596,1198" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1706" y="1193" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Complete</text>
+<text x="1706" y="1213" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">and saved?</text>
+<g><rect x="1596" y="1324" width="220" height="132" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+<text x="1614" y="1350" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-01B</text>
+<text x="1798" y="1350" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1614" y="1374" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Fix the problem</text>
+<text x="1614" y="1398" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Fields are marked, or an</text>
+<text x="1614" y="1418" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">error says it was not saved.</text>
+<text x="1614" y="1438" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">All text is kept.</text>
+</g>
+<g><rect x="1896" y="1132" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1914" y="1158" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-02</text>
+<text x="2098" y="1158" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">CHANGES</text>
+<text x="1914" y="1182" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Project is ready</text>
+<text x="1914" y="1206" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">The agreement, budget and</text>
+<text x="1914" y="1226" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">deadline are in one place.</text>
+</g>
+<g><rect x="2196" y="1132" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#52525B" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="2214" y="1158" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">OUTSIDE THE APP</text>
+<text x="2214" y="1182" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Start the agreed work</text>
+<text x="2214" y="1206" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Until the client asks</text>
+<text x="2214" y="1226" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">for something more.</text>
+</g>
+<text x="2590" y="998" font-size="14" font-weight="500" fill="#18181B" text-anchor="end">The dashboard opens</text>
+<text x="656" y="1188" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">New project</text>
+<text x="956" y="1188" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<circle cx="506" cy="1332" r="18" fill="#18181B"/>
+<text x="506" y="1337" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">B</text>
+<text x="518" y="1294" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Open a project</text>
+<circle cx="506" cy="1064" r="18" fill="#18181B"/>
+<text x="506" y="1069" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">H</text>
+<text x="518" y="1112" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Account</text>
+<circle cx="806" cy="1332" r="18" fill="#18181B"/>
+<text x="806" y="1337" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">F</text>
+<text x="818" y="1294" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<circle cx="206" cy="1332" r="18" fill="#18181B"/>
+<text x="206" y="1337" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="1856" y="1188" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<text x="1718" y="1299" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="1418" y="1378" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Try again</text>
+<text x="2487" y="1188" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">No extra requests</text>
+<circle cx="2576" cy="1198" r="18" fill="#18181B"/>
+<text x="2576" y="1203" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">G</text>
+<rect x="56" y="1568" width="2700" height="632" rx="12" fill="#F4F4F5"/>
+<text x="96" y="1606" font-size="20" font-weight="600" fill="#18181B" text-anchor="start">3. Review and send</text>
+<text x="96" y="1630" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Designer</text>
+<polyline points="2306,1264 2306,1528 76,1528 76,2102 88,2102" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="96,2102 86,2108 86,2096" fill="#52525B"/>
+<polyline points="316,2102 388,2102" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="396,2102 386,2108 386,2096" fill="#52525B"/>
+<polyline points="616,2102 688,2102" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="696,2102 686,2108 686,2096" fill="#52525B"/>
+<polyline points="916,2102 988,2102" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="996,2102 986,2108 986,2096" fill="#52525B"/>
+<polyline points="506,1994 506,2028" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="506,2036 512,2026 500,2026" fill="#52525B"/>
+<polyline points="806,1994 806,2028" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="806,2036 812,2026 800,2026" fill="#52525B"/>
+<polyline points="1106,2036 1106,1718 1288,1718" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1296,1718 1286,1724 1286,1712" fill="#52525B"/>
+<polyline points="1216,2102 1288,2102" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1296,2102 1286,2108 1286,2096" fill="#52525B"/>
+<polyline points="1516,1718 1588,1718" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1596,1718 1586,1724 1586,1712" fill="#52525B"/>
+<polyline points="1516,2102 1588,2102" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1596,2102 1586,2108 1586,2096" fill="#52525B"/>
+<polyline points="1706,1784 1706,1836" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1706,1844 1712,1834 1700,1834" fill="#52525B"/>
+<polyline points="1706,2036 1706,1984" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1706,1976 1700,1986 1712,1986" fill="#52525B"/>
+<polyline points="1406,1910 1406,1792" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1406,1784 1400,1794 1412,1794" fill="#52525B"/>
+<polyline points="1406,1910 1406,2028" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1406,2036 1412,2026 1400,2026" fill="#52525B"/>
+<polyline points="1596,1910 1406,1910" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="1406" cy="1910" r="5" fill="#52525B"/>
+<polyline points="1816,1718 1888,1718" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1896,1718 1886,1724 1886,1712" fill="#52525B"/>
+<polyline points="2116,1718 2188,1718" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2196,1718 2186,1724 2186,1712" fill="#52525B"/>
+<polyline points="2416,1718 2452,1718" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2460,1718 2450,1724 2450,1712" fill="#52525B"/>
+<polyline points="1816,2102 1888,2102" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1896,2102 1886,2108 1886,2096" fill="#52525B"/>
+<polyline points="2116,2102 2188,2102" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2196,2102 2186,2108 2186,2096" fill="#52525B"/>
+<polyline points="2416,2102 2488,2102" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2496,2102 2486,2108 2486,2096" fill="#52525B"/>
+<polyline points="2306,2036 2306,1984" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2306,1976 2300,1986 2312,1986" fill="#52525B"/>
+<polyline points="2196,1910 2006,1910 2006,2028" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2006,2036 2012,2026 2000,2026" fill="#52525B"/>
+<g><rect x="96" y="2036" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#52525B" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="114" y="2062" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">OUTSIDE THE APP</text>
+<text x="114" y="2086" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Client asks for more</text>
+<text x="114" y="2110" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">A casual message, such as</text>
+<text x="114" y="2130" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">a chat or an email.</text>
+</g>
+<g><rect x="396" y="2036" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="414" y="2062" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-02</text>
+<text x="414" y="2086" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Project</text>
+<text x="414" y="2110" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">See the agreement and</text>
+<text x="414" y="2130" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">current totals. Choose</text>
+<text x="414" y="2150" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">“New request”.</text>
+</g>
+<g><rect x="696" y="2036" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="714" y="2062" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-03</text>
+<text x="898" y="2062" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">CHANGES</text>
+<text x="714" y="2086" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Review request</text>
+<text x="714" y="2110" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Add the client&#x27;s words and</text>
+<text x="714" y="2130" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">compare with the scope. A</text>
+<text x="714" y="2150" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">draft is saved as you type.</text>
+</g>
+<polygon points="1106,2036 1216,2102 1106,2168 996,2102" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1106" y="2097" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">In the</text>
+<text x="1106" y="2117" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">agreement?</text>
+<g><rect x="1296" y="1652" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1314" y="1678" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-03</text>
+<text x="1314" y="1702" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Explain why it fits</text>
+<text x="1314" y="1726" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Write a reason. No price.</text>
+<text x="1314" y="1746" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">The client is not asked.</text>
+</g>
+<g><rect x="1296" y="2036" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1314" y="2062" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-03</text>
+<text x="1314" y="2086" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Price the extra work</text>
+<text x="1314" y="2110" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Reason, hours, cost, days.</text>
+<text x="1314" y="2130" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Free work costs $0. Check</text>
+<text x="1314" y="2150" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">the client&#x27;s card.</text>
+</g>
+<polygon points="1706,1652 1816,1718 1706,1784 1596,1718" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1706" y="1713" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Complete</text>
+<text x="1706" y="1733" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">and saved?</text>
+<polygon points="1706,2036 1816,2102 1706,2168 1596,2102" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1706" y="2097" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Complete</text>
+<text x="1706" y="2117" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">and saved?</text>
+<g><rect x="1596" y="1844" width="220" height="132" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+<text x="1614" y="1870" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-03</text>
+<text x="1614" y="1894" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Fix the problem</text>
+<text x="1614" y="1918" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Fields are marked, or an</text>
+<text x="1614" y="1938" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">error says it was not saved.</text>
+<text x="1614" y="1958" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">All text is kept.</text>
+</g>
+<g><rect x="1896" y="1652" width="220" height="132" rx="28" fill="#F0FDF4" stroke="#15803D" stroke-width="1.5"/>
+<text x="1914" y="1678" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">RESULT, WEB-02</text>
+<text x="1914" y="1702" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Included</text>
+<text x="1914" y="1726" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">The project confirms it.</text>
+<text x="1914" y="1746" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Budget and deadline</text>
+<text x="1914" y="1766" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">stay the same.</text>
+</g>
+<g><rect x="2196" y="1652" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#52525B" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="2214" y="1678" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">OUTSIDE THE APP</text>
+<text x="2214" y="1702" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Tell the client</text>
+<text x="2214" y="1726" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">It is covered, with</text>
+<text x="2214" y="1746" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">no extra charge.</text>
+</g>
+<g><rect x="1896" y="2036" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1914" y="2062" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-03A</text>
+<text x="2098" y="2062" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">CHANGES</text>
+<text x="1914" y="2086" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Send to the client</text>
+<text x="1914" y="2110" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Add a short message. Send</text>
+<text x="1914" y="2130" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">by email, or copy the link.</text>
+</g>
+<polygon points="2306,2036 2416,2102 2306,2168 2196,2102" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="2306" y="2107" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Delivered?</text>
+<g><rect x="2196" y="1844" width="220" height="132" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+<text x="2214" y="1870" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">EML-02</text>
+<text x="2398" y="1870" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="2214" y="1894" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Email not delivered</text>
+<text x="2214" y="1918" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">The designer is told. Fix</text>
+<text x="2214" y="1938" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">the address, or copy the</text>
+<text x="2214" y="1958" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">link instead.</text>
+</g>
+<g><rect x="2496" y="2036" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="2514" y="2062" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">EML-03</text>
+<text x="2698" y="2062" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="2514" y="2086" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Client gets the link</text>
+<text x="2514" y="2110" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">The email shows who it is</text>
+<text x="2514" y="2130" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">from and what it is about.</text>
+</g>
+<text x="2290" y="1518" font-size="14" font-weight="500" fill="#18181B" text-anchor="end">The client wants something extra</text>
+<text x="656" y="2092" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">New</text>
+<circle cx="506" cy="1976" r="18" fill="#18181B"/>
+<text x="506" y="1981" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">B</text>
+<circle cx="806" cy="1976" r="18" fill="#18181B"/>
+<text x="806" y="1981" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">D</text>
+<text x="1118" y="2014" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Yes</text>
+<text x="1256" y="2092" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">No</text>
+<text x="1718" y="1819" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="1718" y="2011" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="1418" y="1898" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Try again</text>
+<text x="1856" y="1708" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<circle cx="2478" cy="1718" r="18" fill="#18181B"/>
+<text x="2478" y="1723" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">G</text>
+<text x="1856" y="2092" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<text x="2456" y="2092" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<text x="2318" y="2011" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="2018" y="1898" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Try again</text>
+<rect x="56" y="2280" width="2700" height="824" rx="12" fill="#F4F4F5"/>
+<text x="96" y="2318" font-size="20" font-weight="600" fill="#18181B" text-anchor="start">4. Client answers</text>
+<text x="96" y="2342" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Client. No account needed</text>
+<polyline points="2606,2168 2606,2240 76,2240 76,2622 88,2622" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="96,2622 86,2628 86,2616" fill="#52525B"/>
+<polyline points="206,2514 206,2548" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="206,2556 212,2546 200,2546" fill="#52525B"/>
+<polyline points="316,2622 388,2622" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="396,2622 386,2628 386,2616" fill="#52525B"/>
+<polyline points="616,2622 688,2622" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="696,2622 686,2628 686,2616" fill="#52525B"/>
+<polyline points="916,2622 988,2622" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="996,2622 986,2628 986,2616" fill="#52525B"/>
+<polyline points="506,2688 506,2932" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="506,2940 512,2930 500,2930" fill="#52525B"/>
+<polyline points="506,2880 206,2880 206,2932" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="206,2940 212,2930 200,2930" fill="#52525B"/>
+<circle cx="506" cy="2880" r="5" fill="#52525B"/>
+<polyline points="1216,2622 1288,2622" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1296,2622 1286,2628 1286,2616" fill="#52525B"/>
+<polyline points="1106,2688 1106,2814 1288,2814" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1296,2814 1286,2820 1286,2808" fill="#52525B"/>
+<polyline points="1106,2556 1106,2504" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1106,2496 1100,2506 1112,2506" fill="#52525B"/>
+<polyline points="996,2430 962,2430" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="954,2430 964,2424 964,2436" fill="#52525B"/>
+<polyline points="1516,2622 1588,2622" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1596,2622 1586,2628 1586,2616" fill="#52525B"/>
+<polyline points="1816,2622 1888,2622" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1896,2622 1886,2628 1886,2616" fill="#52525B"/>
+<polyline points="2116,2622 2188,2622" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2196,2622 2186,2628 2186,2616" fill="#52525B"/>
+<polyline points="1706,2556 1706,2504" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1706,2496 1700,2506 1712,2506" fill="#52525B"/>
+<polyline points="2006,2556 2006,2504" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2006,2496 2000,2506 2012,2506" fill="#52525B"/>
+<polyline points="2006,2364 2006,2338 1406,2338 1406,2548" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1406,2556 1412,2546 1400,2546" fill="#52525B"/>
+<polyline points="1596,2430 1406,2430" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="1406" cy="2430" r="5" fill="#52525B"/>
+<polyline points="1516,2814 1588,2814" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1596,2814 1586,2820 1586,2808" fill="#52525B"/>
+<polyline points="1816,2814 2188,2814" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2196,2814 2186,2820 2186,2808" fill="#52525B"/>
+<polyline points="1706,2880 1706,2932" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1706,2940 1712,2930 1700,2930" fill="#52525B"/>
+<polyline points="1596,3006 1406,3006 1406,2888" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1406,2880 1400,2890 1412,2890" fill="#52525B"/>
+<polyline points="2416,2622 2488,2622" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2496,2622 2486,2628 2486,2616" fill="#52525B"/>
+<polyline points="2416,2814 2566,2814 2566,2696" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2566,2688 2560,2698 2572,2698" fill="#52525B"/>
+<g><rect x="996" y="2364" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1014" y="2390" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">CLI-01</text>
+<text x="1198" y="2390" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1014" y="2414" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Ask a question</text>
+<text x="1014" y="2438" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">It goes to the designer by</text>
+<text x="1014" y="2458" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">email. The request stays</text>
+<text x="1014" y="2478" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">pending.</text>
+</g>
+<g><rect x="96" y="2556" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="114" y="2582" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">CLI-01</text>
+<text x="298" y="2582" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">CHANGES</text>
+<text x="114" y="2606" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Open the link</text>
+<text x="114" y="2630" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">A private link, on any</text>
+<text x="114" y="2650" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">device. No login.</text>
+</g>
+<polygon points="506,2556 616,2622 506,2688 396,2622" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="506" y="2617" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Still waiting</text>
+<text x="506" y="2637" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">for an answer?</text>
+<g><rect x="696" y="2556" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="714" y="2582" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">CLI-01</text>
+<text x="714" y="2606" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">See what changes</text>
+<text x="714" y="2630" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">The request, why it is extra,</text>
+<text x="714" y="2650" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">and the old and new budget</text>
+<text x="714" y="2670" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">and deadline.</text>
+</g>
+<polygon points="1106,2556 1216,2622 1106,2688 996,2622" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1106" y="2627" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Approve?</text>
+<g><rect x="1296" y="2556" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1314" y="2582" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">CLI-01</text>
+<text x="1498" y="2582" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">CHANGES</text>
+<text x="1314" y="2606" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Approve</text>
+<text x="1314" y="2630" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Type a name. The name,</text>
+<text x="1314" y="2650" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">date and time are recorded.</text>
+</g>
+<polygon points="1706,2556 1816,2622 1706,2688 1596,2622" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1706" y="2617" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Name</text>
+<text x="1706" y="2637" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">valid?</text>
+<g><rect x="1596" y="2364" width="220" height="132" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+<text x="1614" y="2390" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">CLI-01</text>
+<text x="1614" y="2414" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Fix the name</text>
+<text x="1614" y="2438" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">It is missing, or longer</text>
+<text x="1614" y="2458" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">than 80 characters.</text>
+</g>
+<polygon points="2006,2556 2116,2622 2006,2688 1896,2622" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="2006" y="2617" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Unchanged</text>
+<text x="2006" y="2637" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">and saved?</text>
+<g><rect x="1896" y="2364" width="220" height="132" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+<text x="1914" y="2390" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">CLI-01</text>
+<text x="1914" y="2414" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Not recorded</text>
+<text x="1914" y="2438" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">The budget changed: check</text>
+<text x="1914" y="2458" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">the new figures. Or saving</text>
+<text x="1914" y="2478" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">failed. The name is kept.</text>
+</g>
+<g><rect x="2196" y="2556" width="220" height="132" rx="28" fill="#F0FDF4" stroke="#15803D" stroke-width="1.5"/>
+<text x="2214" y="2582" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">RESULT</text>
+<text x="2214" y="2606" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Approved</text>
+<text x="2214" y="2630" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Budget and deadline are</text>
+<text x="2214" y="2650" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">updated. The figures the</text>
+<text x="2214" y="2670" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">client saw are kept.</text>
+</g>
+<g><rect x="1296" y="2748" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1314" y="2774" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">CLI-01</text>
+<text x="1314" y="2798" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Decline</text>
+<text x="1314" y="2822" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Add a comment if wanted.</text>
+<text x="1314" y="2842" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">“Go back” returns to</text>
+<text x="1314" y="2862" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">the first choice.</text>
+</g>
+<polygon points="1706,2748 1816,2814 1706,2880 1596,2814" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1706" y="2809" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Valid and</text>
+<text x="1706" y="2829" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">saved?</text>
+<g><rect x="1596" y="2940" width="220" height="132" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+<text x="1614" y="2966" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">CLI-01</text>
+<text x="1614" y="2990" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Fix the problem</text>
+<text x="1614" y="3014" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">The comment is too long, or</text>
+<text x="1614" y="3034" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">saving failed. The comment</text>
+<text x="1614" y="3054" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">is kept.</text>
+</g>
+<g><rect x="2196" y="2748" width="220" height="132" rx="28" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+<text x="2214" y="2774" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">RESULT</text>
+<text x="2214" y="2798" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Declined</text>
+<text x="2214" y="2822" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Budget and deadline</text>
+<text x="2214" y="2842" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">stay the same.</text>
+</g>
+<g><rect x="2496" y="2556" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="2514" y="2582" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">CLI-01, EML-04</text>
+<text x="2698" y="2582" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="2514" y="2606" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">See the confirmation</text>
+<text x="2514" y="2630" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">The answer is final. The</text>
+<text x="2514" y="2650" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">client gets a copy by email.</text>
+</g>
+<g><rect x="96" y="2940" width="220" height="132" rx="28" fill="#E4E4E7" stroke="#52525B" stroke-width="1.5"/>
+<text x="114" y="2966" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">FINISH, CLI-01</text>
+<text x="298" y="2966" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">CHANGES</text>
+<text x="114" y="2990" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Link does not work</text>
+<text x="114" y="3014" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">The address is wrong or</text>
+<text x="114" y="3034" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">was removed. Ask the</text>
+<text x="114" y="3054" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">designer for a new link.</text>
+</g>
+<g><rect x="396" y="2940" width="220" height="132" rx="28" fill="#E4E4E7" stroke="#52525B" stroke-width="1.5"/>
+<text x="414" y="2966" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">FINISH, CLI-01</text>
+<text x="414" y="2990" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Already closed</text>
+<text x="414" y="3014" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Shows the earlier answer, or</text>
+<text x="414" y="3034" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">says it was withdrawn.</text>
+<text x="414" y="3054" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Nothing to do.</text>
+</g>
+<text x="2590" y="2230" font-size="14" font-weight="500" fill="#18181B" text-anchor="end">The client opens the email</text>
+<circle cx="206" cy="2496" r="18" fill="#18181B"/>
+<text x="206" y="2501" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">C</text>
+<text x="656" y="2612" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<text x="518" y="2718" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="1256" y="2612" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<text x="1118" y="2718" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="1118" y="2531" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Not sure</text>
+<circle cx="936" cy="2430" r="18" fill="#18181B"/>
+<text x="936" y="2435" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">E</text>
+<text x="1856" y="2612" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<text x="2156" y="2612" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<text x="1718" y="2531" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="2018" y="2531" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="1418" y="2374" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Try again</text>
+<text x="1856" y="2804" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<text x="1718" y="2915" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="1418" y="2994" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Try again</text>
+<rect x="56" y="3184" width="2700" height="824" rx="12" fill="#F4F4F5"/>
+<text x="96" y="3222" font-size="20" font-weight="600" fill="#18181B" text-anchor="start">5. Follow up and finish the project</text>
+<text x="96" y="3246" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Designer</text>
+<polyline points="2646,2688 2646,3144 76,3144 76,3526 88,3526" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="96,3526 86,3532 86,3520" fill="#52525B"/>
+<polyline points="206,3418 206,3452" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="206,3460 212,3450 200,3450" fill="#52525B"/>
+<polyline points="316,3526 388,3526" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="396,3526 386,3532 386,3520" fill="#52525B"/>
+<polyline points="616,3526 688,3526" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="696,3526 686,3532 686,3520" fill="#52525B"/>
+<polyline points="806,3460 806,3334 988,3334" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="996,3334 986,3340 986,3328" fill="#52525B"/>
+<polyline points="916,3526 988,3526" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="996,3526 986,3532 986,3520" fill="#52525B"/>
+<polyline points="806,3592 806,3718 988,3718" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="996,3718 986,3724 986,3712" fill="#52525B"/>
+<polyline points="1216,3334 1288,3334" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1296,3334 1286,3340 1286,3328" fill="#52525B"/>
+<polyline points="1406,3226 1406,3260" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1406,3268 1412,3258 1400,3258" fill="#52525B"/>
+<polyline points="1516,3334 1588,3334" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1596,3334 1586,3340 1586,3328" fill="#52525B"/>
+<polyline points="1816,3334 1888,3334" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1896,3334 1886,3340 1886,3328" fill="#52525B"/>
+<polyline points="1706,3268 1706,3226" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1706,3218 1700,3228 1712,3228" fill="#52525B"/>
+<polyline points="2116,3334 2188,3334" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2196,3334 2186,3340 2186,3328" fill="#52525B"/>
+<polyline points="2416,3334 2488,3334" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2496,3334 2486,3340 2486,3328" fill="#52525B"/>
+<polyline points="1216,3526 2188,3526" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2196,3526 2186,3532 2186,3520" fill="#52525B"/>
+<polyline points="2416,3526 2452,3526" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2460,3526 2450,3532 2450,3520" fill="#52525B"/>
+<polyline points="2306,3592 2306,3634" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2306,3642 2312,3632 2300,3632" fill="#52525B"/>
+<polyline points="1216,3718 1288,3718" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1296,3718 1286,3724 1286,3712" fill="#52525B"/>
+<polyline points="1106,3784 1106,3836" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1106,3844 1112,3834 1100,3834" fill="#52525B"/>
+<polyline points="996,3910 962,3910" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="954,3910 964,3904 964,3916" fill="#52525B"/>
+<polyline points="1516,3718 1588,3718" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1596,3718 1586,3724 1586,3712" fill="#52525B"/>
+<polyline points="1816,3718 1888,3718" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1896,3718 1886,3724 1886,3712" fill="#52525B"/>
+<polyline points="1706,3784 1706,3836" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1706,3844 1712,3834 1700,3834" fill="#52525B"/>
+<polyline points="1596,3910 1406,3910 1406,3792" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1406,3784 1400,3794 1412,3794" fill="#52525B"/>
+<polyline points="1816,3910 1930,3910" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1938,3910 1928,3916 1928,3904" fill="#52525B"/>
+<polyline points="2006,3652 2006,3526" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="2006" cy="3526" r="5" fill="#52525B"/>
+<g><rect x="96" y="3460" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="114" y="3486" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">EML-05</text>
+<text x="298" y="3486" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="114" y="3510" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Get told by email</text>
+<text x="114" y="3534" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">An answer, a question, or</text>
+<text x="114" y="3554" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">no answer after three days.</text>
+</g>
+<g><rect x="396" y="3460" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="414" y="3486" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-02A</text>
+<text x="598" y="3486" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">CHANGES</text>
+<text x="414" y="3510" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Request details</text>
+<text x="414" y="3534" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">See the status, the figures,</text>
+<text x="414" y="3554" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">and the answer or question.</text>
+</g>
+<polygon points="806,3460 916,3526 806,3592 696,3526" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="806" y="3521" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">What is</text>
+<text x="806" y="3541" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">the status?</text>
+<g><rect x="996" y="3268" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1014" y="3294" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-02</text>
+<text x="1014" y="3318" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">See the new totals</text>
+<text x="1014" y="3342" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Current budget and deadline</text>
+<text x="1014" y="3362" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">now include the extra work.</text>
+</g>
+<g><rect x="1296" y="3268" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#52525B" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1314" y="3294" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">OUTSIDE THE APP</text>
+<text x="1314" y="3318" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Do the work</text>
+<text x="1314" y="3342" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">What was agreed, plus</text>
+<text x="1314" y="3362" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">any approved extra.</text>
+</g>
+<polygon points="1706,3268 1816,3334 1706,3400 1596,3334" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1706" y="3329" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Project</text>
+<text x="1706" y="3349" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">finished?</text>
+<g><rect x="1896" y="3268" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1914" y="3294" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-15</text>
+<text x="2098" y="3294" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1914" y="3318" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Close the project</text>
+<text x="1914" y="3342" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Settle any waiting request.</text>
+<text x="1914" y="3362" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Then check the final budget,</text>
+<text x="1914" y="3382" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">deadline and answers.</text>
+</g>
+<g><rect x="2196" y="3268" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="2214" y="3294" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-15</text>
+<text x="2398" y="3294" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="2214" y="3318" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Download the record</text>
+<text x="2214" y="3342" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">A PDF for the client or</text>
+<text x="2214" y="3362" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">for the invoice.</text>
+</g>
+<g><rect x="2496" y="3268" width="220" height="132" rx="28" fill="#F0FDF4" stroke="#15803D" stroke-width="1.5"/>
+<text x="2514" y="3294" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">FINISH, OUTSIDE THE APP</text>
+<text x="2514" y="3318" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Invoice the client</text>
+<text x="2514" y="3342" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">The final amount is agreed</text>
+<text x="2514" y="3362" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">and recorded. The app does</text>
+<text x="2514" y="3382" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">not take the payment.</text>
+</g>
+<g><rect x="996" y="3460" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1014" y="3486" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-02A</text>
+<text x="1014" y="3510" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Read the comment</text>
+<text x="1014" y="3534" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">The totals have not changed.</text>
+<text x="1014" y="3554" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">The extra work does</text>
+<text x="1014" y="3574" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">not start.</text>
+</g>
+<polygon points="2306,3460 2416,3526 2306,3592 2196,3526" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="2306" y="3521" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Offer something</text>
+<text x="2306" y="3541" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">else?</text>
+<polygon points="1106,3652 1216,3718 1106,3784 996,3718" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1106" y="3713" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Still</text>
+<text x="1106" y="3733" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">needed?</text>
+<g><rect x="996" y="3844" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1014" y="3870" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-02A</text>
+<text x="1198" y="3870" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">CHANGES</text>
+<text x="1014" y="3894" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Reply or remind</text>
+<text x="1014" y="3918" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Answer the question, or</text>
+<text x="1014" y="3938" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">send the link again.</text>
+</g>
+<g><rect x="1296" y="3652" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1314" y="3678" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-02B</text>
+<text x="1314" y="3702" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Withdraw</text>
+<text x="1314" y="3726" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Confirm, or keep the</text>
+<text x="1314" y="3746" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">request. This cannot</text>
+<text x="1314" y="3766" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">be undone.</text>
+</g>
+<polygon points="1706,3652 1816,3718 1706,3784 1596,3718" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="1706" y="3723" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Withdrawn?</text>
+<g><rect x="1596" y="3844" width="220" height="132" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+<text x="1614" y="3870" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-02A</text>
+<text x="1614" y="3894" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Not withdrawn</text>
+<text x="1614" y="3918" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">If saving failed, try again.</text>
+<text x="1614" y="3938" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">If the client answered first,</text>
+<text x="1614" y="3958" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">the details show the answer.</text>
+</g>
+<g><rect x="1896" y="3652" width="220" height="132" rx="28" fill="#E4E4E7" stroke="#52525B" stroke-width="1.5"/>
+<text x="1914" y="3678" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">RESULT</text>
+<text x="2098" y="3678" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">CHANGES</text>
+<text x="1914" y="3702" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Withdrawn</text>
+<text x="1914" y="3726" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">The totals stay the same.</text>
+<text x="1914" y="3746" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">The client is told by email.</text>
+</g>
+<text x="2630" y="3134" font-size="14" font-weight="500" fill="#18181B" text-anchor="end">ScopeGuard emails the designer</text>
+<circle cx="206" cy="3400" r="18" fill="#18181B"/>
+<text x="206" y="3405" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">E</text>
+<text x="818" y="3438" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Approved</text>
+<text x="956" y="3516" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Declined</text>
+<text x="818" y="3622" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Pending</text>
+<circle cx="1406" cy="3208" r="18" fill="#18181B"/>
+<text x="1406" y="3213" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">G</text>
+<text x="1856" y="3324" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<circle cx="1706" cy="3200" r="18" fill="#18181B"/>
+<text x="1706" y="3205" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="1718" y="3248" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<circle cx="2478" cy="3526" r="18" fill="#18181B"/>
+<text x="2478" y="3531" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">G</text>
+<text x="2438" y="3516" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">No</text>
+<circle cx="2306" cy="3660" r="18" fill="#18181B"/>
+<text x="2306" y="3665" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">D</text>
+<text x="2318" y="3622" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Yes: start from a copy</text>
+<text x="1256" y="3708" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">No</text>
+<text x="1118" y="3819" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Yes</text>
+<circle cx="936" cy="3910" r="18" fill="#18181B"/>
+<text x="936" y="3915" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">C</text>
+<text x="1856" y="3708" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<text x="1718" y="3819" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="1418" y="3898" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Try again</text>
+<text x="1877" y="3900" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Answered first</text>
+<circle cx="1956" cy="3910" r="18" fill="#18181B"/>
+<text x="1956" y="3915" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">E</text>
+<rect x="56" y="4048" width="2700" height="440" rx="12" fill="#F4F4F5"/>
+<text x="96" y="4086" font-size="20" font-weight="600" fill="#18181B" text-anchor="start">6. Plan and account</text>
+<text x="96" y="4110" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Designer</text>
+<polyline points="316,4198 388,4198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="396,4198 386,4204 386,4192" fill="#52525B"/>
+<polyline points="616,4198 688,4198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="696,4198 686,4204 686,4192" fill="#52525B"/>
+<polyline points="916,4198 988,4198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="996,4198 986,4204 986,4192" fill="#52525B"/>
+<polyline points="806,4264 806,4316" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="806,4324 812,4314 800,4314" fill="#52525B"/>
+<polyline points="696,4390 506,4390 506,4272" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="506,4264 500,4274 512,4274" fill="#52525B"/>
+<polyline points="1216,4198 1252,4198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1260,4198 1250,4204 1250,4192" fill="#52525B"/>
+<polyline points="206,4314 206,4272" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="206,4264 200,4274 212,4274" fill="#52525B"/>
+<polyline points="1706,4314 1706,4272" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1706,4264 1700,4274 1712,4274" fill="#52525B"/>
+<polyline points="1816,4198 1888,4198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1896,4198 1886,4204 1886,4192" fill="#52525B"/>
+<polyline points="2116,4198 2152,4198" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2160,4198 2150,4204 2150,4192" fill="#52525B"/>
+<polyline points="2006,4264 2006,4316" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2006,4324 2012,4314 2000,4314" fill="#52525B"/>
+<polyline points="2116,4390 2188,4390" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2196,4390 2186,4396 2186,4384" fill="#52525B"/>
+<polyline points="2416,4390 2488,4390" fill="none" stroke="#52525B" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2496,4390 2486,4396 2486,4384" fill="#52525B"/>
+<g><rect x="96" y="4132" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="114" y="4158" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-16</text>
+<text x="298" y="4158" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="114" y="4182" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Choose a plan</text>
+<text x="114" y="4206" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Compare the free and paid</text>
+<text x="114" y="4226" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">plans. Or close a project</text>
+<text x="114" y="4246" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">to stay on the free plan.</text>
+</g>
+<g><rect x="396" y="4132" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#52525B" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="414" y="4158" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">PAYMENT PROVIDER</text>
+<text x="598" y="4158" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="414" y="4182" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Pay</text>
+<text x="414" y="4206" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Card details are entered on</text>
+<text x="414" y="4226" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">the provider&#x27;s own page.</text>
+</g>
+<polygon points="806,4132 916,4198 806,4264 696,4198" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="806" y="4203" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Paid?</text>
+<g><rect x="696" y="4324" width="220" height="132" rx="8" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+<text x="714" y="4350" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-16, EML-06</text>
+<text x="898" y="4350" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="714" y="4374" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Payment failed</text>
+<text x="714" y="4398" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Also if a renewal fails. Try</text>
+<text x="714" y="4418" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">again. After that, back to</text>
+<text x="714" y="4438" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">the free plan.</text>
+</g>
+<g><rect x="996" y="4132" width="220" height="132" rx="28" fill="#F0FDF4" stroke="#15803D" stroke-width="1.5"/>
+<text x="1014" y="4158" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">RESULT</text>
+<text x="1198" y="4158" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1014" y="4182" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Paid plan starts</text>
+<text x="1014" y="4206" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">More active projects. It</text>
+<text x="1014" y="4226" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">renews until it is cancelled.</text>
+<text x="1014" y="4246" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">A receipt comes by email.</text>
+</g>
+<g><rect x="1596" y="4132" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1614" y="4158" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-17</text>
+<text x="1798" y="4158" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1614" y="4182" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Account</text>
+<text x="1614" y="4206" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Change the business details,</text>
+<text x="1614" y="4226" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">password, emails and plan.</text>
+</g>
+<polygon points="2006,4132 2116,4198 2006,4264 1896,4198" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="2006" y="4193" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">Close the</text>
+<text x="2006" y="4213" font-size="16" font-weight="600" fill="#18181B" text-anchor="middle">account?</text>
+<g><rect x="1896" y="4324" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="1914" y="4350" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-17</text>
+<text x="2098" y="4350" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="1914" y="4374" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Download your data</text>
+<text x="1914" y="4398" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Every project, request</text>
+<text x="1914" y="4418" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">and answer.</text>
+</g>
+<g><rect x="2196" y="4324" width="220" height="132" rx="8" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="2214" y="4350" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">WEB-17A</text>
+<text x="2398" y="4350" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="2214" y="4374" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Confirm</text>
+<text x="2214" y="4398" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Type the account&#x27;s email.</text>
+<text x="2214" y="4418" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">Any paid plan is cancelled.</text>
+<text x="2214" y="4438" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">This cannot be undone.</text>
+</g>
+<g><rect x="2496" y="4324" width="220" height="132" rx="28" fill="#E4E4E7" stroke="#52525B" stroke-width="1.5"/>
+<text x="2514" y="4350" font-size="12" font-weight="500" fill="#52525B" text-anchor="start">FINISH</text>
+<text x="2698" y="4350" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="end">NEW</text>
+<text x="2514" y="4374" font-size="16" font-weight="600" fill="#18181B" text-anchor="start">Account closed</text>
+<text x="2514" y="4398" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">A last email confirms it.</text>
+<text x="2514" y="4418" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Client links stop working.</text>
+</g>
+<text x="956" y="4188" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">Yes</text>
+<text x="818" y="4299" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">No</text>
+<text x="518" y="4378" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Try again</text>
+<circle cx="1278" cy="4198" r="18" fill="#18181B"/>
+<text x="1278" y="4203" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">A</text>
+<circle cx="206" cy="4332" r="18" fill="#18181B"/>
+<text x="206" y="4337" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">F</text>
+<circle cx="1706" cy="4332" r="18" fill="#18181B"/>
+<text x="1706" y="4337" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">H</text>
+<circle cx="2178" cy="4198" r="18" fill="#18181B"/>
+<text x="2178" y="4203" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="2138" y="4188" font-size="14" font-weight="500" fill="#18181B" text-anchor="middle">No</text>
+<text x="2018" y="4299" font-size="14" font-weight="500" fill="#18181B" text-anchor="start">Yes</text>
+<rect x="56" y="4532" width="32" height="24" rx="4" fill="#FFFFFF" stroke="#71717A" stroke-width="1.5"/>
+<text x="100" y="4549" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Step in ScopeGuard</text>
+<rect x="248" y="4532" width="32" height="24" rx="4" fill="#FFFFFF" stroke="#52525B" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="292" y="4549" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Step outside the app</text>
+<polygon points="472,4532 488,4544 472,4556 456,4544" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="2"/>
+<text x="500" y="4549" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Decision</text>
+<rect x="596" y="4532" width="32" height="24" rx="12" fill="#E4E4E7" stroke="#52525B" stroke-width="1.5"/>
+<text x="640" y="4549" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Start, result or finish</text>
+<rect x="800" y="4532" width="32" height="24" rx="4" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+<text x="844" y="4549" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Fix a problem</text>
+<circle cx="976" cy="4544" r="18" fill="#18181B"/>
+<text x="976" y="4549" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">A</text>
+<text x="1004" y="4549" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Continues at the same letter</text>
+<text x="1236" y="4549" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="start">NEW</text>
+<text x="1272" y="4549" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Not designed or built</text>
+<text x="1436" y="4549" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="start">CHANGES</text>
+<text x="1506" y="4549" font-size="14" font-weight="400" fill="#18181B" text-anchor="start">Exists, but works differently at launch</text>
+<text x="1790" y="4549" font-size="14" font-weight="400" fill="#52525B" text-anchor="start">WEB: designer&#x27;s app and website.  CLI: client&#x27;s page.  EML: email.</text></svg>

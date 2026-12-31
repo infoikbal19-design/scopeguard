@@ -1,0 +1,10 @@
+# Never upload these to Vercel. It does not go by .gitignore.
+/.data
+/local-login.md
+.env*
+/node_modules
+/.next
+/coverage
+*.tsbuildinfo
+*.pem
+.DS_Store

@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+/* Tokens from ideate-design-guide.md, section 5.
+   Tailwind's own colors, text sizes, radii, shadows and container sizes are
+   cleared, so only the guide's values can be used. */
+@theme {
+  --color-*: initial;
+  --text-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --container-*: initial;
+  --font-weight-*: initial;
+  --breakpoint-*: initial;
+
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+
+  --color-white: #ffffff;
+  --color-zinc-50: #fafafa;
+  --color-zinc-100: #f4f4f5;
+  --color-zinc-200: #e4e4e7;
+  --color-zinc-500: #71717a;
+  --color-zinc-600: #52525b;
+  --color-zinc-900: #18181b;
+  --color-blue-700: #1d4ed8;
+  --color-blue-800: #1e40af;
+  --color-blue-50: #eff6ff;
+  --color-green-700: #15803d;
+  --color-green-50: #f0fdf4;
+  --color-amber-700: #b45309;
+  --color-amber-50: #fffbeb;
+  --color-red-700: #b91c1c;
+  --color-red-800: #991b1b;
+  --color-red-50: #fef2f2;
+
+  --color-background: var(--color-zinc-50);
+  --color-card: var(--color-white);
+  --color-foreground: var(--color-zinc-900);
+  --color-muted-foreground: var(--color-zinc-600);
+  --color-muted: var(--color-zinc-100);
+  --color-border: var(--color-zinc-200);
+  --color-input: var(--color-zinc-500);
+  --color-primary: var(--color-blue-700);
+  --color-primary-foreground: var(--color-white);
+  --color-primary-hover: var(--color-blue-800);
+  --color-primary-subtle: var(--color-blue-50);
+  --color-ring: var(--color-blue-700);
+  --color-success: var(--color-green-700);
+  --color-success-subtle: var(--color-green-50);
+  --color-warning: var(--color-amber-700);
+  --color-warning-subtle: var(--color-amber-50);
+  --color-destructive: var(--color-red-700);
+  --color-destructive-hover: var(--color-red-800);
+  --color-destructive-subtle: var(--color-red-50);
+  --color-overlay: rgb(24 24 27 / 50%);
+
+  --text-display: 1.75rem;
+  --text-display--line-height: 2.25rem;
+  --text-heading: 1.25rem;
+  --text-heading--line-height: 1.75rem;
+  --text-body: 1rem;
+  --text-body--line-height: 1.5rem;
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.25rem;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1rem;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  --spacing-target-min: 2.75rem;
+
+  --radius-control: 0.5rem;
+  --radius-card: 0.75rem;
+  --radius-full: 9999px;
+
+  --container-page: 70rem;
+  --container-approval: 35rem;
+  --container-panel: 30rem;
+
+  /* Sizes used in the drawings that had no token (test-handoff.md, section 1) */
+  --spacing-column-gap: 4rem;
+  --spacing-old-value: 7rem;
+  --spacing-textarea: 6rem;
+  --spacing-topbar: 3.75rem;
+  --spacing-row-figure: 10.5rem;
+  --spacing-row-waiting: 11rem;
+  --spacing-row-status: 8rem;
+
+  --shadow-overlay: 0 8px 24px rgb(24 24 27 / 12%);
+  --shadow-bar: 0 -8px 24px rgb(24 24 27 / 12%);
+
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+  --duration-base: 200ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+  --animate-fade-in: fade-in var(--duration-base) var(--ease-standard);
+  --animate-fade-out: fade-out var(--duration-base) var(--ease-standard);
+  --animate-slide-in: slide-in var(--duration-base) var(--ease-standard);
+  --animate-slide-out: slide-out var(--duration-base) var(--ease-standard);
+  --animate-appear-late: appear 1ms linear 200ms both;
+
+  @keyframes fade-in { from { opacity: 0; } }
+  @keyframes fade-out { to { opacity: 0; } }
+  @keyframes slide-in { from { transform: translateX(100%); } }
+  @keyframes slide-out { to { transform: translateX(100%); } }
+  @keyframes appear { from { visibility: hidden; } to { visibility: visible; } }
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    /* Keeps a focused field clear of the fixed bar on a phone */
+    scroll-padding-block: 1.5rem;
+  }
+  @media (width < 48rem) {
+    html { scroll-padding-bottom: 7rem; }
+  }
+  button:not(:disabled), [role="radio"] { cursor: pointer; }
+}
+
+/* Focus: 2 px ring with a 2 px gap, on every control */
+@utility focus-ring {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  &:focus-visible { outline-color: var(--color-ring); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    transition-duration: 0.01ms !important;
+  }
+  [data-motion] { animation-duration: 0.01ms !important; }
+}
